@@ -1,0 +1,149 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #0b2e61;
+  background-color: #fff; 
+}
+header {
+  background-color: #ffe066;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+.logo {
+  height: 100px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.logo:hover {
+  transform: scale(1.05);
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #0b2e61;
+  font-weight: 600;
+}
+nav a.active {
+  text-decoration: underline;
+}
+
+.hero {
+  background-color: #fff9c4;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.hero img {
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 40px 20px;
+}
+.card {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.card i {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+.blue { background-color: #4285F4; }
+.yellow { background-color: #fdd835; color: #0b2e61; }
+.green { background-color: #4CAF50; }
+
+main {
+  padding: 40px;
+}
+
+main img.wide-img {
+  width: 100%;       
+  max-width: 700px;  
+  display: block;
+  margin: 20px auto; 
+  height: auto;      
+  border-radius: 10px;
+}
+.services {
+  display: flex;
+  flex-wrap: wrap;         
+  gap: 30px;               
+  justify-content: center; 
+  max-width: 1200px;       
+  margin: 0 auto;          
+  padding: 0 10px;
+}
+.service-card {
+  flex: 1 1 300px;         
+  max-width: 350px;        
+  text-align: center;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.service-card img {
+  width: 100%;       
+  max-width: 300px;  
+  height: auto;     
+  display: block;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+input, textarea, button {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #0b2e61;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #083059;
+}
+
+footer {
+  background-color: #0b2e61;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.social a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
